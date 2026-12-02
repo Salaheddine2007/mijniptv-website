@@ -1827,5 +1827,12 @@
   "title": "IPTV Belgium",
   "keyword": "iptv belgium",
   "date": "2026-12-01"
+ },
+ {
+  "slug": "iptv-services",
+  "url": "https://mijniptv.com/iptv-services/",
+  "title": "IPTV Services",
+  "keyword": "iptv services",
+  "date": "2026-12-02"
  }
 ]
