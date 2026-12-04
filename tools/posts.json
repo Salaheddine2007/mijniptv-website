@@ -1841,5 +1841,12 @@
   "title": "EPG On IPTV",
   "keyword": "epg on iptv",
   "date": "2026-12-03"
+ },
+ {
+  "slug": "home-iptv",
+  "url": "https://mijniptv.com/home-iptv/",
+  "title": "Home IPTV",
+  "keyword": "home iptv",
+  "date": "2026-12-04"
  }
 ]
