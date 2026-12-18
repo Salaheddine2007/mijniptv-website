@@ -1,5 +1,103 @@
 [
 {
+"keyword": "iptv smarters",
+"slug": "iptv-smarters",
+"volume": 1900,
+"kd": 20,
+"intent": "Informational"
+},
+{
+"keyword": "beste iptv aanbieders 2026 nederland",
+"slug": "beste-iptv-aanbieders-2026-nederland",
+"volume": 720,
+"kd": 17,
+"intent": "Informational"
+},
+{
+"keyword": "iptv suppliers",
+"slug": "iptv-suppliers",
+"volume": 590,
+"kd": 22,
+"intent": "Informational"
+},
+{
+"keyword": "iptv test",
+"slug": "iptv-test",
+"volume": 390,
+"kd": 5,
+"intent": "Informational"
+},
+{
+"keyword": "iptv trial",
+"slug": "iptv-trial",
+"volume": 320,
+"kd": 3,
+"intent": "Informational"
+},
+{
+"keyword": "iptv free trial",
+"slug": "iptv-free-trial",
+"volume": 260,
+"kd": 4,
+"intent": "Informational"
+},
+{
+"keyword": "beste iptv provider",
+"slug": "beste-iptv-provider",
+"volume": 320,
+"kd": 10,
+"intent": "Informational"
+},
+{
+"keyword": "beste iptv player",
+"slug": "beste-iptv-player",
+"volume": 260,
+"kd": 7,
+"intent": "Informational"
+},
+{
+"keyword": "iptv code",
+"slug": "iptv-code",
+"volume": 260,
+"kd": 5,
+"intent": "Informational"
+},
+{
+"keyword": "android box",
+"slug": "android-box",
+"volume": 480,
+"kd": 18,
+"intent": "Informational"
+},
+{
+"keyword": "ip tv box",
+"slug": "ip-tv-box",
+"volume": 480,
+"kd": 20,
+"intent": "Informational"
+},
+{
+"keyword": "iptv apps gratis",
+"slug": "iptv-apps-gratis",
+"volume": 390,
+"kd": 15,
+"intent": "Informational"
+},
+{
+"keyword": "flix iptv",
+"slug": "flix-iptv",
+"volume": 480,
+"kd": 19,
+"intent": "Informational"
+},
+{
+"keyword": "iptv player",
+"slug": "iptv-player",
+"volume": 1000,
+"kd": 35,
+"intent": "Informational"
+},
+{
 "keyword": "apple tv and iptv",
 "slug": "apple-tv-and-iptv",
 "volume": 110,
